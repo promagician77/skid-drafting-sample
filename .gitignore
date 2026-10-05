@@ -1,3 +1,5 @@
 .vercel
 .DS_Store
 __pycache__
+config.bat
+node_modules
